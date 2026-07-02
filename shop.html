@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop - Frank's Enterprises</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="navbar">
+    <div class="logo">Frank's Enterprises</div>
+    <nav>
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+  <section class="hero hero-small">
+    <div class="hero-content">
+      <h1>Shop Products</h1>
+      <p>Select items and add them to cart.</p>
+    </div>
+  </section>
+
+  <main class="products">
+    <h2>Kitchen Items</h2>
+    <div class="grid" id="kitchenGrid"></div>
+
+    <h2>Cookers</h2>
+    <div class="grid" id="cookersGrid"></div>
+
+    <h2>Electronics</h2>
+    <div class="grid" id="electronicsGrid"></div>
+  </main>
+
+  <script src="shop.js"></script>
+</body>
+</html>
